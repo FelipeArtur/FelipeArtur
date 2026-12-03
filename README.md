@@ -21,7 +21,7 @@ My work spans firmware and web software. I've built systems for medical equipmen
 
 - 🛠️ Building new projects
 - 💻 Contributing to open source
-- 📚 Studying data processing and machine learning
+- 📚 Studying new things
 
 ---
 
