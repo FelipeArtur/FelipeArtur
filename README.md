@@ -26,5 +26,5 @@ My work spans firmware and web software. I've built systems for medical equipmen
 ---
 
 <p align="center">
-  <samp>c++ · c · stm32 · python · react · sql · linux · docker</samp>
+  <samp>c/c++ · python · react · sql · linux · docker</samp>
 </p>
